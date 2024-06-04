@@ -1,0 +1,2 @@
+Bienvenido a la API del Proyecto Final
+Esta API ha sido desarrollada en Spring Boot para una aplicación Android de reseñas sobre cine. Proporciona funcionalidades para gestionar películas, listas de películas, reseñas de usuarios y autenticación.
