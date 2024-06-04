@@ -2,7 +2,7 @@
 
 Antes de comenzar a trabajar con esta API, asegúrate de tener instalados los siguientes componentes en tu entorno de desarrollo:
 
-- JDK 17: La API está construida utilizando Java 17, por lo que necesitas tener el JDK 17 instalado.
+- **JDK 17**: La API está construida utilizando Java 17, por lo que necesitas tener el JDK 17 instalado.
 - Maven: Utilizado para gestionar las dependencias del proyecto y para construir el proyecto.
 - MySQL: La base de datos utilizada para almacenar la información de las películas, usuarios, reseñas y listas de películas.
 
