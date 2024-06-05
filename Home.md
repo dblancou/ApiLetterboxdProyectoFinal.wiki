@@ -25,6 +25,6 @@ La arquitectura de esta API sigue el patrón de diseño de capas, lo que mejora 
 
 ## Uso Esperado
 
-Esta API está destinada a ser utilizada por la aplicación movil de mi Proyecto Final, ya que necesiten de una backend robusta para gestionar datos de películas y reseñas. La integración con se realiza a través de solicitudes HTTP estándar utilizando JSON como formato de intercambio de datos.
+Esta API está destinada a ser utilizada por la aplicación movil de mi Proyecto Final, ya que necesita de una backend robusta para gestionar datos de películas y reseñas. La integración con se realiza a través de solicitudes HTTP estándar utilizando JSON como formato de intercambio de datos.
 
 
